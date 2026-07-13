@@ -71,10 +71,20 @@ a{
 .carte-membre{
   display: flex;
 }
-.carte-membre img{
+.cadre{
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: var(--couleur-secondaire);
   aspect-ratio: 1/1;
-  object-fit: cover;
-  width: 60%;
+  
+}
+.marc{
+  transform: scale(1.1);
+}
+.yara{
+  transform: translateY(70px) scale(2.1);
 }
 .apropos-contenu{
   display: flex;
